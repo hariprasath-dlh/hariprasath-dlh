@@ -30,7 +30,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="38" alt="LinkedIn">
   </a>
   &nbsp;
-  <a href="https://hariprasath-dlh.github.io/hariprasath-portfolio/">
+  <a href="https://hariprasath-portfolio-flax.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white" height="38" alt="Portfolio">
   </a>
   &nbsp;
